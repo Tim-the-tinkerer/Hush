@@ -1,4 +1,4 @@
-# Hush
+# Hush - Your menu bar. Your choice.
 
 Hush hides the macOS 27.3 menu bar badge for System & App Protection Override.
 
